@@ -1,0 +1,20 @@
+Before making any changes, perform a complete audit of my existing game project.
+
+I want you to:
+
+1. Inspect all existing HTML, CSS and JavaScript files.
+2. Understand the entire game architecture and how its systems interact.
+3. Identify existing gameplay mechanics, progression systems, UI components and save systems.
+4. Identify bugs, performance issues, duplicated code and potential architectural problems.
+5. Evaluate the visual quality and overall user experience.
+6. Identify opportunities to improve the game without compromising its existing functionality.
+
+IMPORTANT:
+- Do not modify any files yet.
+- Do not rewrite the game.
+- Do not remove or simplify existing features.
+- Do not make assumptions about functionality without inspecting the actual code.
+
+First, provide me with a detailed technical audit and a prioritized improvement roadmap.
+
+I want to develop this project professionally and incrementally.
